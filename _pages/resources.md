@@ -48,6 +48,14 @@ These files are courtesy of Saahil Karpe.
 
 <!--- 2026 --->
 ## Elementary/middle education resource
+
+Links to LEGO Spike Prime videos:
+
+(1) [BIOGLOW Challenges 10-minute video](https://www.youtube.com/watch?v=uhZZ8O1StiQ)
+
+(2) [2024-2025 robot development](https://photos.google.com/album/AF1QipPHJKiH4muhBiWsY-GQHxZl2s78bFc-0yaWeT5z)
+
+
 Link to LEGO Spike Prime online simulator
 
 [LEGO Spike Prime online simulator - link 1 - rover sequential movements](https://www.cs2n.org/badges/virtual-spike-prime-coding-2-0-iris-rover-challenge/mini-challenge-sequential-movements)
